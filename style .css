@@ -1,0 +1,644 @@
+*{margin: 0 ;
+padding: 0;
+box-sizing: border-box;}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+
+.wrapper {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.container {
+    width: 85%;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+header {
+    width: 100%;
+}
+
+.navbar {
+    height: 75px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #328c68;
+    line-height: 1.1;
+}
+
+.logo small {
+    display: block;
+    font-size: 9px;
+    color: #344b57;
+    font-weight: 400;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #172c39;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #36a574;
+}
+
+.access-btn {
+    border: none;
+    background: #3c946c;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.access-btn:hover {
+    background: #26734f;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section {
+    min-height: 490px;
+    padding: 90px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            rgba(5, 28, 45, 0.88),
+            rgba(5, 28, 45, 0.88)
+        ),
+        url("hero-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.badge {
+    display: inline-block;
+    background: #e9f5ed;
+    color: #378d65;
+    padding: 6px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.hero-section h1 {
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 18px;
+    color: #ffffff;
+}
+
+.hero-section h1 span {
+    color: #38b878;
+}
+
+.describtion {
+    max-width: 650px;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #d4e0e7;
+    margin-bottom: 25px;
+}
+
+.hero-btns {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 5px;
+    background: #3da477;
+    color: white;
+    font-size: 13px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #27865d;
+}
+
+.btn-secondary {
+    padding: 12px 22px;
+    background: transparent;
+    color: white;
+    border: 1px solid #a8bac4;
+    border-radius: 5px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    background: #ffffff;
+    color: #102b3b;
+}
+
+
+/* =========================
+   FEATURES / PROBLEM SECTION
+========================= */
+
+.problems-section {
+    padding: 70px 0 60px;
+    background: #ffffff;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: #102b3b;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    font-size: 14px;
+    color: #87949c;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.problem-card {
+    padding: 30px 18px;
+    background: #ffffff;
+    text-align: center;
+    border: 1px solid #f1f2f2;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.problem-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+.icon-circl {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #f15b68;
+    color: white;
+    font-size: 20px;
+}
+
+.problem-card h3 {
+    font-size: 16px;
+    color: #102b3b;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.problem-card p {
+    font-size: 12px;
+    color: #87949c;
+    line-height: 1.7;
+}
+
+
+/* =========================
+   SOLUTION SECTION
+========================= */
+
+.section-solution-section {
+    padding: 65px 0 80px;
+    background: #ffffff;
+}
+
+.solution-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.diagram-box {
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fcfcfc;
+}
+
+.diagram-ring {
+    width: 230px;
+    height: 230px;
+    border: 2px solid #9fc7b1;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.center-bulb {
+    width: 120px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f8f8f4;
+    border-radius: 50%;
+    font-size: 55px;
+}
+
+.node {
+    position: absolute;
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+    font-size: 22px;
+}
+
+.node-top {
+    top: -28px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.node-right {
+    right: -28px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.node-bottom-right {
+    bottom: -25px;
+    right: 15px;
+}
+
+.node-bottom-left {
+    bottom: -25px;
+    left: 15px;
+}
+
+.node-left {
+    left: -28px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+/* Solution Content */
+
+.solution-copy {
+    padding: 20px 0;
+}
+
+.eyebrow {
+    display: block;
+    color: #38936d;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.solution-copy h2 {
+    font-size: 36px;
+    line-height: 1.25;
+    color: #102b3b;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.solution-copy p {
+    font-size: 14px;
+    color: #7d8990;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.check-list {
+    list-style: none;
+}
+
+.check-list li {
+    font-size: 13px;
+    color: #344d58;
+    margin-bottom: 13px;
+}
+
+
+/* =========================
+   CTA SECTION
+========================= */
+
+.cta-section {
+    padding: 40px 0 80px;
+}
+
+.cta-box {
+    padding: 65px 30px;
+    background: #f7f7f4;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.cta-box h2 {
+    font-size: 32px;
+    color: #102b3b;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.cta-box p {
+    font-size: 14px;
+    color: #7d8990;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.cta-box .btn-primary {
+    margin-bottom: 15px;
+}
+
+.cta-note {
+    display: block;
+    color: #87949c;
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.site-footer {
+    background: #001b30;
+    color: #ffffff;
+    padding: 65px 0 25px;
+}
+
+.footer-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 45px;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.brand {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-mark {
+    font-size: 26px;
+    color: #3cb47c;
+    font-weight: 800;
+}
+
+.brand small {
+    font-size: 10px;
+    color: #c0cbd1;
+}
+
+.social-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.social-box span {
+    font-size: 13px;
+    color: #ffffff;
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icons a {
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.12);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 50%;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: #38a977;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 25px;
+}
+
+.footer-bottom p {
+    color: #a9b8c1;
+    font-size: 11px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: auto;
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .access-btn {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+    .hero-section {
+        min-height: 420px;
+        padding: 70px 20px;
+    }
+
+    .hero-section h1 {
+        font-size: 36px;
+    }
+
+    .describtion {
+        font-size: 13px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .solution-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .solution-copy h2 {
+        font-size: 30px;
+    }
+
+    .diagram-box {
+        min-height: 320px;
+    }
+
+    .cta-box h2 {
+        font-size: 27px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .navbar {
+        justify-content: space-between;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero-section {
+        min-height: 400px;
+        padding: 60px 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 29px;
+    }
+
+    .hero-btns {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-btns button {
+        width: 220px;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .problem-card {
+        padding: 25px 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .solution-copy h2 {
+        font-size: 27px;
+    }
+
+    .diagram-ring {
+        width: 190px;
+        height: 190px;
+    }
+
+    .center-bulb {
+        width: 100px;
+        height: 100px;
+    }
+
+    .cta-box {
+        padding: 45px 18px;
+    }
+
+    .cta-box h2 {
+        font-size: 24px;
+    }
+
+    .footer-top {
+        gap: 25px;
+    }
+}
